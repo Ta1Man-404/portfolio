@@ -22,11 +22,12 @@ CSP-заголовок в production-сборке.
 
 ## Структура
 
-- `01-smoothie-bowl/` — собранный статический сайт (то, что отдаёт GitHub Pages)
+- `01-smoothie-bowl/` — собранный статический сайт
 - `02-sushi-set/` — собранный статический сайт
 - `03-coffee-beans/` — собранный статический сайт
 - `04-pizza-oven/` — собранный статический сайт
 - `05-burger-street/` — собранный статический сайт
+- 
 - `src/01-smoothie-bowl/` — исходники проекта (Vite: `npm i`, `npm run dev`, `npm run build`)
 - `src/02-sushi-set/` — исходники проекта
 - `src/03-coffee-beans/` — исходники проекта
