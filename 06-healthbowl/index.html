@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HealthBowl — смузи-боулы с доставкой | Здоровье и вкус в одной чашке</title>
+  <meta name="description" content="Натуральные смузи-боулы из свежих ягод и фруктов без термообработки и заморозки. Быстрая доставка, бесплатно от 1000 ₽. Выберите свой боул!">
+  <link rel="canonical" href="https://ta1man-404.github.io/portfolio/06-healthbowl/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HealthBowl — здоровье и вкус в одной чашке">
+  <meta property="og:description" content="Самые свежие, сочные, натуральные смузи-боулы наполнят энергией и поднимут настроение.">
+  <meta property="og:image" content="img/hero-bowl.webp">
+  <meta property="og:url" content="https://ta1man-404.github.io/portfolio/06-healthbowl/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0D031C">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="fonts/montserrat-alternates-v18-cyrillic_latin-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/nunito-v32-cyrillic_latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="./assets/index-CpEZhw6w.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CJr3Ww6z.css">
+</head>
+<body id="top">
+
+  <!-- Прогресс скролла -->
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar"></span></div>
+
+  <!-- ======================= ШАПКА ======================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="HealthBowl — на главную">
+        <span class="logo__badge" aria-hidden="true">HB</span>
+        <span class="logo__text">HealthBowl</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#advantages">Преимущества</a></li>
+          <li><a class="nav__link" href="#menu">Боулы</a></li>
+          <li><a class="nav__link" href="#order">Заказ</a></li>
+        </ul>
+      </nav>
+      <button class="burger-btn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Мобильное меню -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Мобильная навигация" hidden>
+    <ul class="mobile-menu__list">
+      <li><a class="mobile-menu__link" href="#advantages">Преимущества</a></li>
+      <li><a class="mobile-menu__link" href="#menu">Боулы</a></li>
+      <li><a class="mobile-menu__link" href="#order">Заказ</a></li>
+    </ul>
+  </nav>
+
+  <!-- Боковая точечная навигация (scroll-spy) -->
+  <nav class="dots-nav" aria-label="Навигация по секциям">
+    <ul class="dots-nav__list">
+      <li><a class="dots-nav__dot" href="#hero" data-section="hero"><span class="dots-nav__label">Главная</span></a></li>
+      <li><a class="dots-nav__dot" href="#advantages" data-section="advantages"><span class="dots-nav__label">Преимущества</span></a></li>
+      <li><a class="dots-nav__dot" href="#menu" data-section="menu"><span class="dots-nav__label">Боулы</span></a></li>
+      <li><a class="dots-nav__dot" href="#order" data-section="order"><span class="dots-nav__label">Заказ</span></a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- ======================= HERO ======================= -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <h1 class="hero__title" id="hero-title">
+          <span class="scramble" data-text="HealthBowl — здоровье">HealthBowl — здоровье</span>
+          <span class="scramble hero__title-accent" data-text="и вкус в одной чашке">и вкус в одной чашке</span>
+        </h1>
+        <p class="hero__subtitle">Самые свежие, сочные, натуральные смузи-боулы наполнят энергией, помогут снять стресс и поднять настроение!</p>
+
+        <a class="btn btn--gold hero__cta magnetic" href="#menu">Выбрать боул</a>
+
+        <div class="hero__planet">
+          <div class="hero__bowl">
+            <img src="img/hero-bowl.webp" alt="Смузи-боул с манго, черникой и бананом" width="480" height="480" fetchpriority="high">
+          </div>
+
+          <!-- Вращающийся бейдж с круговым текстом -->
+          <svg class="hero__badge" viewBox="0 0 200 200" aria-hidden="true">
+            <defs>
+              <path id="badge-circle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"></path>
+            </defs>
+            <circle class="hero__badge-bg" cx="100" cy="100" r="98"></circle>
+            <text class="hero__badge-text">
+              <textPath href="#badge-circle">СВЕЖО • НАТУРАЛЬНО • ВКУСНО • СВЕЖО • НАТУРАЛЬНО • ВКУСНО •</textPath>
+            </text>
+          </svg>
+
+          <!-- Орбиты с ягодами -->
+          <div class="orbit orbit--inner" aria-hidden="true">
+            <span class="orbit__item" style="--a: 0deg"><img src="img/berry-blueberry.webp" alt="" width="56" height="56"></span>
+            <span class="orbit__item" style="--a: 120deg"><img src="img/berry-strawberry.webp" alt="" width="64" height="64"></span>
+            <span class="orbit__item" style="--a: 240deg"><img src="img/berry-raspberry.webp" alt="" width="56" height="56"></span>
+          </div>
+          <div class="orbit orbit--outer" aria-hidden="true">
+            <span class="orbit__item" style="--a: 45deg"><img src="img/berry-blackberry.webp" alt="" width="52" height="52"></span>
+            <span class="orbit__item" style="--a: 135deg"><img src="img/berry-currant.webp" alt="" width="48" height="48"></span>
+            <span class="orbit__item" style="--a: 225deg"><img src="img/berry-strawberry.webp" alt="" width="56" height="56"></span>
+            <span class="orbit__item" style="--a: 315deg"><img src="img/berry-blueberry.webp" alt="" width="44" height="44"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= ПРЕИМУЩЕСТВА ======================= -->
+    <section class="advantages" id="advantages" aria-labelledby="advantages-title">
+      <div class="container">
+        <h2 class="section-title" id="advantages-title">
+          <span class="scramble" data-text="Почему HealthBowl?">Почему HealthBowl?</span>
+        </h2>
+        <ul class="advantages__list">
+          <li class="advantage" data-blur>
+            <div class="advantage__planet">
+              <img class="advantage__photo" src="img/adv-capsule.webp" alt="Капсула с витаминами" width="220" height="220" loading="lazy">
+              <span class="advantage__ring" aria-hidden="true"><i></i></span>
+            </div>
+            <h3 class="advantage__title">Польза</h3>
+            <p class="advantage__text">Зарядит твой организм щедрой порцией витаминов и минералов, а натуральные сахара удовлетворят дневную тягу к сладкому.</p>
+          </li>
+          <li class="advantage" data-blur>
+            <div class="advantage__planet">
+              <img class="advantage__photo" src="img/adv-basket.webp" alt="Корзина свежих фруктов" width="220" height="220" loading="lazy">
+              <span class="advantage__ring" aria-hidden="true"><i></i></span>
+            </div>
+            <h3 class="advantage__title">Качество</h3>
+            <p class="advantage__text">Только натуральные и свежие ингредиенты, без термообработки и заморозки — вся польза сохранится в вашем боуле.</p>
+          </li>
+          <li class="advantage" data-blur>
+            <div class="advantage__planet">
+              <img class="advantage__photo" src="img/adv-scooter.webp" alt="Курьер на скутере" width="220" height="220" loading="lazy">
+              <span class="advantage__ring" aria-hidden="true"><i></i></span>
+            </div>
+            <h3 class="advantage__title">Сервис</h3>
+            <p class="advantage__text">Наши курьеры быстро доставят ваш заказ в удобное для вас время и место. Бесплатно при заказе от 1000 ₽.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================= БОУЛЫ (drag-лента) ======================= -->
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <h2 class="section-title" id="menu-title">
+          <span class="scramble" data-text="Выбери свой боул">Выбери свой боул</span>
+        </h2>
+        <p class="menu__hint">Тяните ленту или листайте стрелками</p>
+      </div>
+
+      <div class="menu__viewport" id="menuViewport">
+        <ul class="menu__track" id="menuTrack"><!-- карточки рендерятся из JS --></ul>
+      </div>
+
+      <div class="container menu__controls">
+        <button class="menu__arrow" id="menuPrev" type="button" aria-label="Предыдущий боул">←</button>
+        <div class="menu__progress" aria-hidden="true"><span class="menu__progress-fill" id="menuProgress"></span></div>
+        <button class="menu__arrow" id="menuNext" type="button" aria-label="Следующий боул">→</button>
+      </div>
+    </section>
+
+    <!-- ======================= ЗАКАЗ ======================= -->
+    <section class="order" id="order" aria-labelledby="order-title">
+      <div class="container">
+        <h2 class="section-title" id="order-title">
+          <span class="scramble" data-text="Оформление заказа">Оформление заказа</span>
+        </h2>
+
+        <div class="order__grid">
+          <form class="order__form" id="orderForm" novalidate>
+            <div class="field">
+              <label class="field__label" for="orderBowl">Боул</label>
+              <select class="field__input" id="orderBowl" name="bowl">
+                <option value="">— Выберите боул —</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field__label" for="orderName">Имя</label>
+              <input class="field__input" id="orderName" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться?">
+            </div>
+            <div class="field">
+              <label class="field__label" for="orderPhone">Телефон</label>
+              <input class="field__input" id="orderPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__">
+            </div>
+            <p class="order__error" id="orderError" role="alert" hidden></p>
+            <button class="btn btn--gold magnetic" type="submit">Оформить заказ</button>
+          </form>
+
+          <!-- Круг-планета заказа -->
+          <div class="order__planet" id="orderPlanet">
+            <div class="order__orbit" id="orderOrbit" aria-hidden="true"></div>
+            <div class="order__core" id="orderCore">
+              <p class="order__core-title">Ваш заказ</p>
+              <p class="order__core-empty" id="orderEmpty">Пока пусто.<br>Добавьте боул из меню —<br>он сядет на орбиту.</p>
+              <div class="order__core-info" id="orderInfo" hidden>
+                <p class="order__core-count" id="orderCount"></p>
+                <p class="order__core-total">Итого: <b id="orderTotal">0 ₽</b></p>
+              </div>
+            </div>
+            <!-- Экран успеха -->
+            <div class="order__success" id="orderSuccess" hidden>
+              <p class="order__success-title">Заказ принят!</p>
+              <p class="order__success-text" id="orderSuccessText"></p>
+              <button class="order__success-again" id="orderAgain" type="button">Собрать новый</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= ФУТЕР ======================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a class="logo" href="#top" aria-label="HealthBowl — наверх">
+        <span class="logo__badge" aria-hidden="true">HB</span>
+        <span class="logo__text">HealthBowl</span>
+      </a>
+      <p class="footer__rights">© 2026 HealthBowl. Все права защищены</p>
+    </div>
+  </footer>
+
+</body>
+</html>
